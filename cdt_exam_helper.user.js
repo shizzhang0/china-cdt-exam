@@ -3,7 +3,8 @@
 // @namespace    local.timothy.china-cdt-exam
 // @version      0.3.2
 // @description  拦截 startExam 响应（新版 MD5 答案），在考试页高亮正确选项；题序、选项顺序被打乱均不影响
-// @author       timothy
+// @author       Timothy
+// @license      MIT
 // @match        *://*.china-cdt.com/*
 // @run-at       document-start
 // @grant        none
