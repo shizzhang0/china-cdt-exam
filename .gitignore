@@ -1,0 +1,12 @@
+# IDE & local tool configs
+.idea/
+.claude/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary / sample exam dumps
+exam.json
+*.log
